@@ -36,7 +36,7 @@ Cephalanthera austiniae plastid, complete genome
 
 ```bash
 
-Cephalanthera austiniae’
+Cephalanthera austiniae
 
 ```
 
