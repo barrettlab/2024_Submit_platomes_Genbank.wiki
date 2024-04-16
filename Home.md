@@ -107,7 +107,9 @@ Cephalanthera austiniae
 ```
 
  E. Note that you are using the same 5’ exon (in the LSC) for both annotations! Fun times!!!
- 15A. tRNA annotations look like this:
+ 
+
+15A. tRNA annotations look like this:
 
 ```bash
 57616	57543	tRNA
